@@ -31,6 +31,7 @@ Top level functions
    arctanh
    argmax
    argmin
+   argsort
    argtopk
    argwhere
    around
@@ -240,6 +241,7 @@ Top level functions
    sin
    sinc
    sinh
+   sort
    spacing
    sqrt
    square
@@ -307,6 +309,7 @@ Array
    Array.cumprod
    Array.cumsum
    Array.dask
+   Array.device
    Array.dot
    Array.dtype
    Array.flatten
@@ -346,6 +349,7 @@ Array
    Array.to_backend
    Array.to_dask_dataframe
    Array.to_delayed
+   Array.to_device
    Array.to_hdf5
    Array.to_svg
    Array.to_tiledb
